@@ -1,0 +1,102 @@
+/* Classic luxury background */
+body {
+  font-family: 'Georgia', serif;
+  background: linear-gradient(to bottom right, #fff5f7, #ffe6e6);
+  background-image: url('images/jewelry-bg.jpg'); /* optional faint jewelry image */
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-position: center;
+  color: #333;
+  text-align: center;
+  padding: 20px;
+}
+
+/* Header */
+header h1 {
+  font-size: 48px;
+  font-weight: bold;
+  color: #b76e79;
+  margin-bottom: 5px;
+}
+
+header p {
+  font-size: 18px;
+  font-style: italic;
+  color: #8c5c6a;
+}
+
+/* Products */
+.products {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  margin-top: 30px;
+  flex-wrap: wrap;
+}
+
+.card {
+  background: rgba(255, 255, 255, 0.9); /* slightly transparent */
+  padding: 15px;
+  width: 250px;
+  border-radius: 15px;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+  transition: transform 0.3s;
+}
+
+.card:hover {
+  transform: scale(1.05);
+}
+
+.card img {
+  width: 100%;
+  border-radius: 12px;
+}
+
+.card h3 {
+  margin: 10px 0 5px 0;
+  color: #b76e79;
+}
+
+.card p {
+  font-weight: bold;
+  margin-bottom: 10px;
+}
+
+button {
+  background: #b76e79;
+  color: white;
+  border: none;
+  padding: 10px 12px;
+  margin: 5px 0;
+  cursor: pointer;
+  border-radius: 5px;
+}
+
+a {
+  display: block;
+  margin-top: 5px;
+  color: #b76e79;
+  text-decoration: none;
+}
+.contact {
+  margin-top: 50px;
+  background: rgba(255, 255, 255, 0.9);
+  padding: 20px;
+  border-radius: 15px;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+}
+
+.contact h2 {
+  color: #b76e79;
+}
+
+.contact p, .contact a {
+  font-size: 16px;
+  color: #333;
+  margin: 5px 0;
+}
+
+.contact a {
+  color: #b76e79;
+  text-decoration: none;
+}
